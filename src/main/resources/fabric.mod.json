@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "gorillaescape",
+  "version": "${version}",
+  "name": "Gorilla Escape",
+  "description": "Gorilla Escape fresh build for Fabric 1.21.1",
+  "authors": ["GorillaEscapeTeam"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.gorillaescape.GorillaEscapeMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
